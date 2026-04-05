@@ -1,0 +1,30 @@
+# WordPress config (contains DB credentials)
+wp-config.php
+
+# Uploads (user-generated content)
+/wp-content/uploads/
+
+# Cache & generated
+/wp-content/cache/
+/wp-content/upgrade/
+/wp-content/backup-db/
+/wp-content/advanced-cache.php
+/wp-content/wp-cache-config.php
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+/wp-content/debug.log

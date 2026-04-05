@@ -1,0 +1,15 @@
+/*
+Theme Name:  Murzal & Partners
+Theme URI:   https://murzalpartners.com
+Author:      Murzal & Partners
+Author URI:  https://murzalpartners.com
+Description: Professional law firm theme for Murzal & Partners (MNP). Features homepage sections, custom post types for Team Members and Practice Areas, and full Contact Form 7 integration.
+Version:     1.0.0
+Requires at least: 6.0
+Tested up to:      6.7
+Requires PHP:      8.0
+License:           Proprietary
+Text Domain:       murzal-partners
+*/
+
+/* Main styles are loaded via functions.php from assets/css/main.css */
